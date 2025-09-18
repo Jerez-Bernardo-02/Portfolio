@@ -1,0 +1,201 @@
+/* ENCABEZADO */
+header{
+    height: 75px;
+    display: flex;
+    background-color: black;
+    color: #F2F2F2;
+    padding-left: 30px;
+}
+
+/* CUERPO */
+body{
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+/* 1° SECCIÓN */
+.one {
+    width: 100%;
+    height: calc(100vh - 75px);
+    display: flex;
+    flex-direction: row;
+    background-image: url('https://cdnb.artstation.com/p/assets/images/images/011/985/289/large/rasel-trainstation.jpg?1532446650');
+    background-size: cover;
+    background-position: center;
+}
+.left {
+    width: 60%;
+    padding: 50px;
+}
+.left h1 {
+    color: black;
+    font-size: 5rem;
+    line-height: 1.3;
+}
+
+/* 2° SECCIÓN */
+.two{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    color: white;
+    flex-direction: row;
+}
+.two-centralBox{
+    height: 40%;
+    width: 60%;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px;
+    overflow: hidden;
+    align-items: center;
+}
+.two-centralBox-left{
+    width: 30%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #424242;
+}
+.two-centralBox-left-face{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.two-centralBox-right{
+    width: 70%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: black;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* 3° SECCION */
+.three{
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.three-upper{
+    background-color: #025373;
+    height: 15%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.three-lower{
+    height: 85%;
+    width: 70%;
+}
+.logos-list{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 125px;
+}
+.logo{
+    height: 100px;
+}
+
+/* 4° SECCION */
+.four{
+    min-height: 100vh;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+.four h2{
+    font-size: 36px;
+    color: white;
+    margin-bottom: 40px; /* separación con las cards */
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card{
+    width: 325px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+}
+.card img{
+    width: 100%;
+    height: auto;
+}
+.card-content{
+    padding: 16px;
+}
+.card-content h3{
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+.card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.3;
+}
+.card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #333;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 16px;
+    color: #fff;
+}
+/*
+    Video utilizado: https://www.youtube.com/watch?v=9FNNkzPBFcE
+*/
+
+/* PIE DE PAGINA */
+footer{
+    background-color: #424242;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #F2F2F2;
+    height: 250px;
+}
+.media{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.social-media{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.social-media-icon{
+    height: 60px;
+}
+.contacts{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
